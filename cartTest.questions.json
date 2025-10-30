@@ -1,0 +1,2917 @@
+[{
+  "_id": {
+    "$oid": "6889fb1eab8f470cf0296837"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68d28fd66f5dc773c972a2ef"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68d28fd66f5dc773c972a2f0"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68d28fd66f5dc773c972a2f1"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68d28fd66f5dc773c972a2f2"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:42.687Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-23T12:17:26.249Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6889fb1eab8f470cf0296831"
+  },
+  "question": "Do you have to have a valid driver's license with automotive insurance to drive a low speed vehicle?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf0296832"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf0296833"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf0296834"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf0296835"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:42.670Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-30T10:59:42.670Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6889fb1eab8f470cf0296841"
+  },
+  "question": "Where can low speed vehicles lawfully be driven?",
+  "options": [
+    {
+      "text": "Roads where the posted speed limit of 35 mph and under.",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "689d7ed2209c61573652a1b0"
+      }
+    },
+    {
+      "text": "Anywhere an automobile can be driven.",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "689d7ed2209c61573652a1b1"
+      }
+    },
+    {
+      "text": "Only on private roads or neighborhoods.",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "689d7ed2209c61573652a1b2"
+      }
+    },
+    {
+      "text": "On highway 98 and or highway 331 South.",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "689d7ed2209c61573652a1b3"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:42.920Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T06:14:42.635Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6889fb1eab8f470cf0296847"
+  },
+  "question": "Can you drink alcohol or be under the influence of any mood-altering substances while driving a low speed vehicle?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf0296848"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf0296849"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf029684a"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf029684b"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:42.926Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-30T10:59:42.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6889fb1eab8f470cf029684d"
+  },
+  "question": "Can you have an open container of alcohol within a low speed vehicle while traveling down the road?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf029684e"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf029684f"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf0296850"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1eab8f470cf0296851"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:42.956Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-30T10:59:42.956Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6889fb1fab8f470cf0296855"
+  },
+  "question": "What do you do if you are traveling down the road and you get a line of automobiles behind you and you are impeding traffic?",
+  "options": [
+    {
+      "text": "Put on your turn signal, pull over in a safe spot and wave them by",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6889fb1fab8f470cf0296856"
+      }
+    },
+    {
+      "text": "Keep going at the fastest speed that you are able to travel",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1fab8f470cf0296857"
+      }
+    },
+    {
+      "text": "Turn around and go in the opposite direction",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1fab8f470cf0296858"
+      }
+    },
+    {
+      "text": "Keep traveling until you reach your destination",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1fab8f470cf0296859"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:43.475Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-30T10:59:43.475Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6889fb1fab8f470cf029685b"
+  },
+  "question": "In the instructional video, what did the man have on top of his low speed vehicle that fell off the top of it?",
+  "options": [
+    {
+      "text": "A cooler",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68d2903a6f5dc773c972a301"
+      }
+    },
+    {
+      "text": "A surfboard",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68d2903a6f5dc773c972a302"
+      }
+    },
+    {
+      "text": "A person",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68d2903a6f5dc773c972a303"
+      }
+    },
+    {
+      "text": "A float",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68d2903a6f5dc773c972a304"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:43.481Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-23T12:19:06.775Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6889fb1fab8f470cf0296863"
+  },
+  "question": "What do children and infants legally need to be secured in while traveling in a low speed vehicle?",
+  "options": [
+    {
+      "text": "Parent's lap with a seatbelt",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68a2fb2ce45f0beb4b658544"
+      }
+    },
+    {
+      "text": "Whatever they are legally required to be secured in a regular automobile",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68a2fb2ce45f0beb4b658545"
+      }
+    },
+    {
+      "text": "In the seat by themselves",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68a2fb2ce45f0beb4b658546"
+      }
+    },
+    {
+      "text": "In the front seat only",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68a2fb2ce45f0beb4b658547"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:43.699Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-18T10:06:36.547Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6889fb1fab8f470cf0296869"
+  },
+  "question": "Do you have to wear your seat belt in a low speed vehicle?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6889fb1fab8f470cf029686a"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1fab8f470cf029686b"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1fab8f470cf029686c"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb1fab8f470cf029686d"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:43.709Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-30T10:59:43.709Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6889fb20ab8f470cf029686f"
+  },
+  "question": "If your low speed vehicle has six seat belts, then up to how many passengers can you have in the vehicle?",
+  "options": [
+    {
+      "text": "4",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb20ab8f470cf0296870"
+      }
+    },
+    {
+      "text": "7 if two of the passengers are under 100 lb",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb20ab8f470cf0296871"
+      }
+    },
+    {
+      "text": "6",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6889fb20ab8f470cf0296872"
+      }
+    },
+    {
+      "text": "It depends on the weight limit",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6889fb20ab8f470cf0296873"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6889da78e3e9d44705b9c7d8"
+  },
+  "sectionNumber": "",
+  "adminId": {
+    "$oid": "6889da79e3e9d44705b9c7da"
+  },
+  "isSuperAdmin": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:59:44.020Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-30T10:59:44.020Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688c9cf86a9a8bbc1f80f594"
+  },
+  "question": "What is the primary purpose of a safety video?",
+  "options": [
+    {
+      "text": "Entertainment",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68908a87db41535d288ee755"
+      }
+    },
+    {
+      "text": "Recruitment",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68908a87db41535d288ee756"
+      }
+    },
+    {
+      "text": "Awareness and accident prevention",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68908a87db41535d288ee757"
+      }
+    },
+    {
+      "text": ". Product promotion",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68908a87db41535d288ee758"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c940d6a9a8bbc1f80f499"
+  },
+  "sectionNumber": "1",
+  "sectionId": {
+    "$oid": "688c98356a9a8bbc1f80f4e0"
+  },
+  "videoId": {
+    "$oid": "688c98356a9a8bbc1f80f4e1"
+  },
+  "adminId": {
+    "$oid": "688c940d6a9a8bbc1f80f49b"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T10:54:48.924Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T10:25:11.816Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca32aa3e32032efd05a55"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "689d7eba209c61573652a18f"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "689d7eba209c61573652a190"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "689d7eba209c61573652a191"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "689d7eba209c61573652a192"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:15.204Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T06:14:18.012Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca335a3e32032efd05a5c"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca335a3e32032efd05a5d"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "688ca335a3e32032efd05a5e"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca335a3e32032efd05a5f"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca335a3e32032efd05a60"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:25.455Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T11:21:25.455Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca337a3e32032efd05a63"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca337a3e32032efd05a64"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "688ca337a3e32032efd05a65"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca337a3e32032efd05a66"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca337a3e32032efd05a67"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:27.142Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T11:21:27.142Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca338a3e32032efd05a6a"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca338a3e32032efd05a6b"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "688ca338a3e32032efd05a6c"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca338a3e32032efd05a6d"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca338a3e32032efd05a6e"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:28.849Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T11:21:28.849Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca33aa3e32032efd05a71"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33aa3e32032efd05a72"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "688ca33aa3e32032efd05a73"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33aa3e32032efd05a74"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33aa3e32032efd05a75"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:30.409Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T11:21:30.409Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca33ca3e32032efd05a78"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33ca3e32032efd05a79"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "688ca33ca3e32032efd05a7a"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33ca3e32032efd05a7b"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33ca3e32032efd05a7c"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:32.035Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T11:21:32.035Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca33da3e32032efd05a7f"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33da3e32032efd05a80"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "688ca33da3e32032efd05a81"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33da3e32032efd05a82"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33da3e32032efd05a83"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:33.822Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T11:21:33.822Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca33fa3e32032efd05a86"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33fa3e32032efd05a87"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "688ca33fa3e32032efd05a88"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33fa3e32032efd05a89"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca33fa3e32032efd05a8a"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:35.306Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T11:21:35.306Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca341a3e32032efd05a8d"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca341a3e32032efd05a8e"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "688ca341a3e32032efd05a8f"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca341a3e32032efd05a90"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca341a3e32032efd05a91"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:37.058Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T11:21:37.058Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "688ca342a3e32032efd05a94"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca342a3e32032efd05a95"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "688ca342a3e32032efd05a96"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca342a3e32032efd05a97"
+      }
+    },
+    {
+      "text": "N/A",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "688ca342a3e32032efd05a98"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "688c8bbe6a9a8bbc1f80f37f"
+  },
+  "adminId": {
+    "$oid": "688c8bbf6a9a8bbc1f80f381"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-01T11:21:38.660Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-01T11:21:38.660Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68918b10bfa5384ce56d5c09"
+  },
+  "question": "What is the capital city of Japan?",
+  "options": [
+    {
+      "text": "Beijing ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68918b10bfa5384ce56d5c0a"
+      }
+    },
+    {
+      "text": "Seoul ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68918b10bfa5384ce56d5c0b"
+      }
+    },
+    {
+      "text": "Tokyo ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68918b10bfa5384ce56d5c0c"
+      }
+    },
+    {
+      "text": " Bangkok",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68918b10bfa5384ce56d5c0d"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68908ce9db41535d288ee77a"
+  },
+  "adminId": {
+    "$oid": "68908ce9db41535d288ee77c"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T04:39:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T04:39:44.637Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68919ea0c1b4f9c3b563b725"
+  },
+  "question": "What is the chemical symbol for gold?",
+  "options": [
+    {
+      "text": "Amazon River",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68919ea0c1b4f9c3b563b726"
+      }
+    },
+    {
+      "text": "Nile River",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68919ea0c1b4f9c3b563b727"
+      }
+    },
+    {
+      "text": "Yangtze River",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68919ea0c1b4f9c3b563b728"
+      }
+    },
+    {
+      "text": " Mississippi River",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68919ea0c1b4f9c3b563b729"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68919968bfa5384ce56d5d8b"
+  },
+  "adminId": {
+    "$oid": "68919968bfa5384ce56d5d8d"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T06:03:13.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T06:03:13.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68919ea1c1b4f9c3b563b72b"
+  },
+  "question": "What is the capital city of Japan?",
+  "options": [
+    {
+      "text": "a) Beijing ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68919ea1c1b4f9c3b563b72c"
+      }
+    },
+    {
+      "text": "b) Seoul ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68919ea1c1b4f9c3b563b72d"
+      }
+    },
+    {
+      "text": "c) Tokyo ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68919ea1c1b4f9c3b563b72e"
+      }
+    },
+    {
+      "text": "d) Bangkok",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68919ea1c1b4f9c3b563b72f"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68919968bfa5384ce56d5d8b"
+  },
+  "adminId": {
+    "$oid": "68919968bfa5384ce56d5d8d"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T06:03:13.036Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T06:03:13.036Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891aa1c47ab67e963f0670e"
+  },
+  "question": "What is the capital city of Japan?",
+  "options": [
+    {
+      "text": "a) Beijing ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891aa1c47ab67e963f0670f"
+      }
+    },
+    {
+      "text": "b) Seoul ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891aa1c47ab67e963f06710"
+      }
+    },
+    {
+      "text": "c) Tokyo ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891aa1c47ab67e963f06711"
+      }
+    },
+    {
+      "text": " Mississippi River",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891aa1c47ab67e963f06712"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891a93d47ab67e963f066d1"
+  },
+  "adminId": {
+    "$oid": "6891a93e47ab67e963f066d3"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T06:52:12.465Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T06:52:12.465Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891aa1d47ab67e963f06715"
+  },
+  "question": "What is the chemical symbol for gold?",
+  "options": [
+    {
+      "text": "a) Beijing ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891aa1d47ab67e963f06716"
+      }
+    },
+    {
+      "text": "Nile River",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891aa1d47ab67e963f06717"
+      }
+    },
+    {
+      "text": "c) Fe ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891aa1d47ab67e963f06718"
+      }
+    },
+    {
+      "text": " Mississippi River",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891aa1d47ab67e963f06719"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891a93d47ab67e963f066d1"
+  },
+  "adminId": {
+    "$oid": "6891a93e47ab67e963f066d3"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T06:52:13.043Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T06:52:13.043Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891b7740f57f3f8187ac1c1"
+  },
+  "question": "What is the chemical symbol for gold?",
+  "options": [
+    {
+      "text": "Amazon River",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1c2"
+      }
+    },
+    {
+      "text": "b) Seoul ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1c3"
+      }
+    },
+    {
+      "text": "c) Tokyo ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1c4"
+      }
+    },
+    {
+      "text": "d) Bangkok",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1c5"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891b6ef0f57f3f8187ac1a9"
+  },
+  "adminId": {
+    "$oid": "6891b6ef0f57f3f8187ac1ab"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T07:49:08.550Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T07:49:08.550Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891b7740f57f3f8187ac1cd"
+  },
+  "question": "What is the capital city of Japan?",
+  "options": [
+    {
+      "text": "a) Beijing ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1ce"
+      }
+    },
+    {
+      "text": "b) Seoul ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1cf"
+      }
+    },
+    {
+      "text": "c) Tokyo ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1d0"
+      }
+    },
+    {
+      "text": "d) Bangkok",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1d1"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891b6ef0f57f3f8187ac1a9"
+  },
+  "adminId": {
+    "$oid": "6891b6ef0f57f3f8187ac1ab"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T07:49:08.570Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T07:49:08.570Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891b7740f57f3f8187ac1c7"
+  },
+  "question": "What is the chemical symbol for gold?",
+  "options": [
+    {
+      "text": "Amazon River",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1c8"
+      }
+    },
+    {
+      "text": "Nile River",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1c9"
+      }
+    },
+    {
+      "text": "c) Tokyo ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1ca"
+      }
+    },
+    {
+      "text": "d) Bangkok",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1cb"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891b6ef0f57f3f8187ac1a9"
+  },
+  "adminId": {
+    "$oid": "6891b6ef0f57f3f8187ac1ab"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T07:49:08.555Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T07:49:08.555Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891b7740f57f3f8187ac1d3"
+  },
+  "question": " What is the capital city of Japan?",
+  "options": [
+    {
+      "text": "a) Beijing ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1d4"
+      }
+    },
+    {
+      "text": "b) Seoul ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1d5"
+      }
+    },
+    {
+      "text": "c) Fe ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1d6"
+      }
+    },
+    {
+      "text": "d) Bangkok",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891b7740f57f3f8187ac1d7"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891b6ef0f57f3f8187ac1a9"
+  },
+  "adminId": {
+    "$oid": "6891b6ef0f57f3f8187ac1ab"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T07:49:08.587Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T07:49:08.587Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891bd360f57f3f8187ac2cf"
+  },
+  "question": "What is the capital city of Japan?",
+  "options": [
+    {
+      "text": "a) Beijing ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891bd360f57f3f8187ac2d0"
+      }
+    },
+    {
+      "text": "Nile River",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891bd360f57f3f8187ac2d1"
+      }
+    },
+    {
+      "text": "Yangtze River",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891bd360f57f3f8187ac2d2"
+      }
+    },
+    {
+      "text": "d) Hg",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891bd360f57f3f8187ac2d3"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891bb2e0f57f3f8187ac278"
+  },
+  "adminId": {
+    "$oid": "6891bb2e0f57f3f8187ac27a"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T08:13:42.924Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T08:13:42.924Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891da418b9896503ab00bc9"
+  },
+  "question": "What is the primary purpose of an admin panel in a web application?",
+  "options": [
+    {
+      "text": "To entertain users",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891da418b9896503ab00bca"
+      }
+    },
+    {
+      "text": "To manage backend server updates",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891da418b9896503ab00bcb"
+      }
+    },
+    {
+      "text": "To control and manage the application's data and user activities",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891da418b9896503ab00bcc"
+      }
+    },
+    {
+      "text": "To display user reviews only",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891da418b9896503ab00bcd"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891d98a8b9896503ab00bb6"
+  },
+  "adminId": {
+    "$oid": "6891d98a8b9896503ab00bb8"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T10:17:37.863Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T10:17:37.863Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891db378b9896503ab00c5c"
+  },
+  "question": "What is the best way to track admin activity and ensure accountability?",
+  "options": [
+    {
+      "text": "Use anonymous login",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891db378b9896503ab00c5d"
+      }
+    },
+    {
+      "text": "Admin activity logs and audit trails",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891db378b9896503ab00c5e"
+      }
+    },
+    {
+      "text": "Disabling logs to protect privacy",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891db378b9896503ab00c5f"
+      }
+    },
+    {
+      "text": "Allowing everyone to use a common admin account",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891db378b9896503ab00c60"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891d98a8b9896503ab00bb6"
+  },
+  "adminId": {
+    "$oid": "6891d98a8b9896503ab00bb8"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T10:21:43.390Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T10:21:43.390Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891dec98b9896503ab00dae"
+  },
+  "question": "What should happen after an admin deletes a user account?",
+  "options": [
+    {
+      "text": "The user gets promoted",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891dec98b9896503ab00daf"
+      }
+    },
+    {
+      "text": "To manage backend server updates",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891dec98b9896503ab00db0"
+      }
+    },
+    {
+      "text": "To control and manage the application's data and user activities",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891dec98b9896503ab00db1"
+      }
+    },
+    {
+      "text": "To display user reviews only",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891dec98b9896503ab00db2"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891dcf08b9896503ab00d68"
+  },
+  "adminId": {
+    "$oid": "6891dcf08b9896503ab00d6a"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T10:36:57.572Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T10:36:57.572Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6891dede8b9896503ab00db7"
+  },
+  "question": "What is the best way to track admin activity and ensure accountability?",
+  "options": [
+    {
+      "text": "Use anonymous login",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6891dede8b9896503ab00db8"
+      }
+    },
+    {
+      "text": "To manage backend server updates",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891dede8b9896503ab00db9"
+      }
+    },
+    {
+      "text": "To control and manage the application's data and user activities",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891dede8b9896503ab00dba"
+      }
+    },
+    {
+      "text": "To display user reviews only",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6891dede8b9896503ab00dbb"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6891dcf08b9896503ab00d68"
+  },
+  "adminId": {
+    "$oid": "6891dcf08b9896503ab00d6a"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-05T10:37:18.615Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-05T10:37:18.615Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf72321d783ef396a4f7"
+  },
+  "question": "Is a golf cart and a low speed vehicle considered equal vehicles as it pertains to driving on County and State roads and their laws and Statutes?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a4f8"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a4f9"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a4fa"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a4fb"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:38.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T11:09:38.639Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf72321d783ef396a4fd"
+  },
+  "question": "Can you drink alcohol or be under the influence of any mood altering substances while driving a low speed vehicle?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a4fe"
+      }
+    },
+    {
+      "text": "No ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a4ff"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a500"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a501"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:38.643Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T11:09:38.643Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf72321d783ef396a507"
+  },
+  "question": "Where can low speed vehicles lawfully be driven?",
+  "options": [
+    {
+      "text": " Roads where the posted speed limit of 35 mph and under ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a508"
+      }
+    },
+    {
+      "text": "Anywhere an automobile can be driven",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a509"
+      }
+    },
+    {
+      "text": " Only on private roads or neighborhoods",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a50a"
+      }
+    },
+    {
+      "text": " On highway 98 and or highway 331 South",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a50b"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:38.980Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T11:09:38.980Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf72321d783ef396a50d"
+  },
+  "question": " Do you have to have a valid driver's license with automotive insurance to drive a low speed vehicle?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a50e"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a50f"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a510"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf72321d783ef396a511"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:38.997Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T11:09:38.997Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf73321d783ef396a513"
+  },
+  "question": "What do children and infants legally need to be secured in while traveling in a low speed vehicle?",
+  "options": [
+    {
+      "text": "Parents lap with a seatbelt",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a514"
+      }
+    },
+    {
+      "text": "Whatever they are legally responsible for being secured in a regular automobile",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a515"
+      }
+    },
+    {
+      "text": "In the seat by themselves",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a516"
+      }
+    },
+    {
+      "text": "In the front seat only",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a517"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:39.023Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T11:09:39.023Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf73321d783ef396a51b"
+  },
+  "question": "If your low speed vehicle has six seat belts then up to how many passengers can you have in the vehicle?",
+  "options": [
+    {
+      "text": " 4",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "689d95380d373e0643f04855"
+      }
+    },
+    {
+      "text": " 7 if two of the passengers are under 100 lb.",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "689d95380d373e0643f04856"
+      }
+    },
+    {
+      "text": "6 ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "689d95380d373e0643f04857"
+      }
+    },
+    {
+      "text": "It depends on the weight limit",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "689d95380d373e0643f04858"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:39.409Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T07:50:16.529Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf73321d783ef396a521"
+  },
+  "question": "What do you do if you are traveling down the road and you get a line of automobiles behind you and you are impeding traffic?",
+  "options": [
+    {
+      "text": "Put on your turn signal, pull over in a safe spot and wave them by",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a522"
+      }
+    },
+    {
+      "text": "Keep going at the fastest speed that you are able to travel",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a523"
+      }
+    },
+    {
+      "text": "Turn around and go to the opposite direction",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a524"
+      }
+    },
+    {
+      "text": "Keep traveling until you reach your destination",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a525"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:39.456Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T11:09:39.456Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf73321d783ef396a529"
+  },
+  "question": " Can you have an open container of alcohol within a low speed vehicle while traveling down the road?",
+  "options": [
+    {
+      "text": "Yes",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a52a"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a52b"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a52c"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf73321d783ef396a52d"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:39.801Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T11:09:39.801Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf73321d783ef396a52f"
+  },
+  "question": "In the instructional video what did the man have on top of his low speed vehicle that fell off the top of it?",
+  "options": [
+    {
+      "text": "surfboard ",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68d4687a6f5dc773c972a333"
+      }
+    },
+    {
+      "text": "person",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68d4687a6f5dc773c972a334"
+      }
+    },
+    {
+      "text": "A cooler",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68d4687a6f5dc773c972a335"
+      }
+    },
+    {
+      "text": "An inflatable unicorn",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68d4687a6f5dc773c972a336"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:39.819Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-24T21:54:02.203Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6899cf74321d783ef396a535"
+  },
+  "question": "Do you have to wear your seat belt in a low speed vehicle?",
+  "options": [
+    {
+      "text": "Yes ",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "6899cf74321d783ef396a536"
+      }
+    },
+    {
+      "text": "No",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf74321d783ef396a537"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf74321d783ef396a538"
+      }
+    },
+    {
+      "text": "NA",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "6899cf74321d783ef396a539"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "6899c889321d783ef396a4bd"
+  },
+  "adminId": {
+    "$oid": "6899c88a321d783ef396a4bf"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-11T11:09:40.308Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T11:09:40.308Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b06a4dd9e37866b27088a3"
+  },
+  "question": "HELLO Test ",
+  "options": [
+    {
+      "text": "YES",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b06a4dd9e37866b27088a4"
+      }
+    },
+    {
+      "text": "NO",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b06a4dd9e37866b27088a5"
+      }
+    },
+    {
+      "text": "NO",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b06a4dd9e37866b27088a6"
+      }
+    },
+    {
+      "text": "YES",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b06a4dd9e37866b27088a7"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b069f9d9e37866b2708898"
+  },
+  "adminId": {
+    "$oid": "68b069f9d9e37866b270889a"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-08-28T14:40:13.040Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-28T14:40:13.040Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b82efc9fd13fdfefb72927"
+  },
+  "question": "Which of the following is the main purpose of a shopping cart in e-commerce?",
+  "options": [
+    {
+      "text": "Display advertisements",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b82efc9fd13fdfefb72928"
+      }
+    },
+    {
+      "text": "Store selected items before checkout",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b82efc9fd13fdfefb72929"
+      }
+    },
+    {
+      "text": "Provide payment gateway service",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b82efc9fd13fdfefb7292a"
+      }
+    },
+    {
+      "text": "Track delivery status",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b82efc9fd13fdfefb7292b"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:05:16.372Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:05:16.372Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b830419fd13fdfefb72984"
+  },
+  "question": "If a customer leaves items in the cart without buying, it is called:",
+  "options": [
+    {
+      "text": "Cart Abandonment",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb72985"
+      }
+    },
+    {
+      "text": "Cart Removal",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb72986"
+      }
+    },
+    {
+      "text": "Cart Renewal",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb72987"
+      }
+    },
+    {
+      "text": "Cart Addition",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb72988"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:10:41.371Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:10:41.371Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b830419fd13fdfefb7298a"
+  },
+  "question": "Which button is generally found along with items in the cart?",
+  "options": [
+    {
+      "text": "Play",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb7298b"
+      }
+    },
+    {
+      "text": "Remove/Delete",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb7298c"
+      }
+    },
+    {
+      "text": "Refresh",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb7298d"
+      }
+    },
+    {
+      "text": "Refresh",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb7298e"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:10:41.377Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:10:41.377Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b830419fd13fdfefb72990"
+  },
+  "question": "What does a cart icon usually look like on e-commerce websites?",
+  "options": [
+    {
+      "text": "A book",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb72991"
+      }
+    },
+    {
+      "text": "A basket/trolley",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb72992"
+      }
+    },
+    {
+      "text": "A dollar sign",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb72993"
+      }
+    },
+    {
+      "text": "A star",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb72994"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:10:41.405Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:10:41.405Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b830419fd13fdfefb72999"
+  },
+  "question": "What does \"Add to Cart\" typically mean on an online store?",
+  "options": [
+    {
+      "text": "Save the product for later",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb7299a"
+      }
+    },
+    {
+      "text": "Buy the product immediately",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb7299b"
+      }
+    },
+    {
+      "text": "Place the product in a virtual cart for purchase",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb7299c"
+      }
+    },
+    {
+      "text": "Compare the product with others",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb7299d"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:10:41.677Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:10:41.677Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b830419fd13fdfefb7299f"
+  },
+  "question": "Which of these is NOT usually part of a shopping cart page?",
+  "options": [
+    {
+      "text": "Product details",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb729a0"
+      }
+    },
+    {
+      "text": "Checkout button",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb729a1"
+      }
+    },
+    {
+      "text": "Search engine",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb729a2"
+      }
+    },
+    {
+      "text": "Price calculation",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb729a3"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:10:41.702Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:10:41.702Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b830419fd13fdfefb729a5"
+  },
+  "question": "Which feature is most important in a shopping cart system?",
+  "options": [
+    {
+      "text": "Weather updates",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb729a6"
+      }
+    },
+    {
+      "text": "Order summary",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb729a7"
+      }
+    },
+    {
+      "text": "Music player",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb729a8"
+      }
+    },
+    {
+      "text": "News updates",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830419fd13fdfefb729a9"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:10:41.705Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:10:41.705Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b830429fd13fdfefb729ae"
+  },
+  "question": "Which of the following helps increase cart conversion?",
+  "options": [
+    {
+      "text": "Complicated checkout",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729af"
+      }
+    },
+    {
+      "text": "Multiple payment options",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729b0"
+      }
+    },
+    {
+      "text": "High shipping charges",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729b1"
+      }
+    },
+    {
+      "text": "Slow website speed",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729b2"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:10:42.205Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:10:42.205Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b830429fd13fdfefb729b4"
+  },
+  "question": "What is usually shown at the bottom of the cart page?",
+  "options": [
+    {
+      "text": "Discount offers",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729b5"
+      }
+    },
+    {
+      "text": "Social media feeds",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729b6"
+      }
+    },
+    {
+      "text": "Customer reviews",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729b7"
+      }
+    },
+    {
+      "text": "Blog articles",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729b8"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:10:42.224Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:10:42.224Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b830429fd13fdfefb729ba"
+  },
+  "question": "Which of these is an example of a physical cart in offline shopping?",
+  "options": [
+    {
+      "text": "Laptop bag",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729bb"
+      }
+    },
+    {
+      "text": "Shopping trolley in supermarkets",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729bc"
+      }
+    },
+    {
+      "text": "Delivery van",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729bd"
+      }
+    },
+    {
+      "text": "Cash counter",
+      "isCorrect": false,
+      "_id": {
+        "$oid": "68b830429fd13fdfefb729be"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68b82ae89300f80149379186"
+  },
+  "adminId": {
+    "$oid": "68b82ae99300f80149379188"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-03T12:10:42.231Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-03T12:10:42.231Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d55ccc6f5dc773c972a48d"
+  },
+  "question": "Alannah is great ",
+  "options": [
+    {
+      "text": "yes",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68d55ccc6f5dc773c972a48e"
+      }
+    },
+    {
+      "text": "yes",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68d55ccc6f5dc773c972a48f"
+      }
+    },
+    {
+      "text": "yes",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68d55ccc6f5dc773c972a490"
+      }
+    },
+    {
+      "text": "yes",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68d55ccc6f5dc773c972a491"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68d55c306f5dc773c972a46b"
+  },
+  "adminId": {
+    "$oid": "68d55c306f5dc773c972a46d"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-25T15:16:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-25T15:16:28.520Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ece55353dad7e2eb9938f4"
+  },
+  "question": "Test",
+  "options": [
+    {
+      "text": "test",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68ece55353dad7e2eb9938f5"
+      }
+    },
+    {
+      "text": "test",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68ece55353dad7e2eb9938f6"
+      }
+    },
+    {
+      "text": "test",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68ece55353dad7e2eb9938f7"
+      }
+    },
+    {
+      "text": "test",
+      "isCorrect": true,
+      "_id": {
+        "$oid": "68ece55353dad7e2eb9938f8"
+      }
+    }
+  ],
+  "locationId": {
+    "$oid": "68ece24c53dad7e2eb9937cf"
+  },
+  "adminId": {
+    "$oid": "68ece24d53dad7e2eb9937d1"
+  },
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-10-13T11:41:07.531Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-13T11:41:07.531Z"
+  },
+  "__v": 0
+}]
